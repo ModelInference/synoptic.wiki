@@ -185,7 +185,7 @@ $ hg commit -m "Handled code review of revision 4967df21c60d"
 
 If you use Eclipse, you should also work through the following steps:
 
-  1. Download and import the following `Code Style` and `Compiler` [Eclipse settings file](http://wiki.synoptic.googlecode.com/hg/eclipse-imports/java-code_syle-compiler-prefs.epf) (by going to `File` -> `Import...`). Don't forget to apply the new style after you import it.
+  1. Download and import the following `Code Style` and `Compiler` [Eclipse settings file](https://github.com/ModelInference/synoptic/raw/master/java-code_syle-compiler-prefs.epf) (by going to `File` -> `Import...`). Don't forget to apply the new style after you import it.
   1. Set save actions by going to Eclipse's preferences/options, and under`Java Editor` and `Save Actions` check "Perform the selection actions on save", "Format source code" and "Format all lines", and "Organize imports".
   1. Use the Unix text file line delimiter (especially important if you are using Windows) by going to Eclipse's preferences/options, and under `General` and `Workspace` set "New text file line delimiter" to be "Unix". The answer to [this question](http://stackoverflow.com/questions/8562564/does-eclipse-on-windows-add-control-m-characters) has a screenshot.
   1. By default Eclipse does not enable assertions. Our projects assume that you have assertions enabled at all times. To globally enable assertions as a default for all projects, go to Window -> Preferences -> Java / Installed JREs. Select the JRE and click "Edit...". In the "Default VM arguments" field, add "-ea".
