@@ -1,5 +1,3 @@
-#summary Lists the Synoptic command line usage screen
-
 # Synoptic Command Line Options #
 ```
 Usage: synoptic [options] <logfiles-to-analyze>
@@ -71,6 +69,6 @@ Debugging Options:
 ```
 
 As of revision: 
-e1ca679d9ea7a5ee495dfdb1d0941fbf3772f853
+b8db4071bfcec758b4e5c981675cbf5968f493b0
 
 **Note: this page is auto-generated. Do not edit.**
