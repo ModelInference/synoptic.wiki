@@ -1,3 +1,5 @@
+#summary Lists the Perfume command line usage screen
+
 # Perfume Command Line Options #
 ```
 Usage: perfume [options] <logfiles-to-analyze>
@@ -11,6 +13,8 @@ Execution Options:
   -q --logLvlQuiet=<boolean>            - Be quiet, do not print much information [default false]
   -v --logLvlVerbose=<boolean>          - Print detailed information during execution [default false]
   --randomSeed=<long>                   - Use a specific random seed for pseudo-random number generator
+  --ignoreIntrByInvs=<boolean>          - Ignore IntrBy invariants. Synoptic currently doesn't support IntrBy Invariants. [default false]
+  --ignoreNFbyInvs=<boolean>            - Ignore NFby invariants [default false]
 
 Parser Options:
   -s --separatorRegExp=<string>         - Partitions separator reg-exp: log lines below and above the matching line are placed into different partitions
@@ -18,19 +22,24 @@ Parser Options:
   -m --partitionRegExp=<string>         - Partitions mapping reg-exp: maps a log line to a partition [default \k<FILE>]
   -i --ignoreNonMatchingLines=<boolean> - Ignore lines that do not match any of the passed regular expressions [default false]
   --traceNormalization=<boolean>        - Independently normalize each trace [default false]
+  --keepOrder=<boolean>                 - Keep events in log order and do not sort by supplied resource values [default true]
   --recoverFromParseErrors=<boolean>    - Ignore parser warnings and attempt to recover from parse errors if possible [default false]
   --debugParse=<boolean>                - Debug the parser by printing field values extracted from the log and then terminate. [default false]
   --dateFormat=<string>                 - Format of the dates contained in the log (required by DATETIME) [default dd/MMM/yyyy:HH:mm:ss]
 
 Input Options:
   -c --argsFilename=<string>            - Command line arguments input filename
+  --inputDelta=<boolean>                - Interpret the supplied time values as delta values instead of absolute values [default false]
 
 Output Options:
   -o --outputPathPrefix=<string>        - Output path prefix for generating Graphviz dot files graphics
+  --outputSupportCount=<boolean>        - Output support counts along with mined invariants [default false]
   --outputInvariantsToFile=<boolean>    - Output invariants to a file [default false]
+  --noModelOutput=<boolean>             - Do not output the final model unless a format is explicitly requested [default false]
   --exportAsGML=<boolean>               - Export models as GML and not DOT files [default false]
   -d --dotExecutablePath=<string>       - Path to the Graphviz dot command executable to use
-  --outputEdgeLabels=<boolean>          - Output transition probabilities on the graph's edge labels [default false]
+  --outputProbLabels=<boolean>          - Output transition probabilities on the graph's edge labels [default false]
+  --outputCountLabels=<boolean>         - Output transition counts on the graph's edge labels [default false]
   --showMedian=<boolean>                - Show median metric value on edges in addition to min and max [default false]
   --showTerminalNode=<boolean>          - Show TERMINAL node in generated graphs. [default true]
   --showInitialNode=<boolean>           - Show INITIAL node in generated graphs. [default true]
@@ -56,7 +65,7 @@ Debugging Options:
   --noRefinement=<boolean>              - Do not perform refinement [default false]
 ```
 
-As of revision:
-b4e374b9a560
+As of revision: 
+e1ca679d9ea7a5ee495dfdb1d0941fbf3772f853
 
 **Note: this page is auto-generated. Do not edit.**

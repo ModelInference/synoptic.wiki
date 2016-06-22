@@ -1,4 +1,6 @@
-# InvariMint Command Line Options #
+#summary Lists the InvariMint command line usage screen
+
+# !InvariMint Command Line Options #
 ```
 Usage: invarimint [options] <logfiles-to-analyze>
 
@@ -37,15 +39,17 @@ Property Type Options:
 Output Options:
   -o --outputPathPrefix=<string>         - Output path prefix for generating Graphviz dot files graphics
   --compareToStandardAlg=<boolean>       - Whether to compare the InvariMint model to the model derived using the non-InvariMint algorithm [default false]
+  --outputModelDiff=<boolean>            - Whether to output a model difference between the InvariMint model and the standard non-InvariMint algorithm [default false]
   --exportStdAlgPGraph=<boolean>         - Export the PGraph model derived using StandardAlg [default false]
   --exportStdAlgDFA=<boolean>            - Exports the DFA model corresponding to the PGraph derived using StandardAlg [default false]
   --exportMinedInvariantDFAs=<boolean>   - Export every mined invariant DFA [default false]
+  --outputLTS=<boolean>                  - Output the final model in the LTS format [default false]
   --logLvlQuiet=<boolean>                - Quietest logging, warnings only [default false]
   --logLvlVerbose=<boolean>              - Verbose logging [default false]
   --logLvlExtraVerbose=<boolean>         - Extra verbose logging [default false]
 ```
 
-As of revision:
-b4e374b9a560
+As of revision: 
+e1ca679d9ea7a5ee495dfdb1d0941fbf3772f853
 
 **Note: this page is auto-generated. Do not edit.**

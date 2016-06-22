@@ -1,3 +1,5 @@
+#summary Lists the CSight command line usage screen
+
 # CSight Command Line Options #
 ```
 Usage: csight [options] <logfiles-to-analyze>
@@ -45,7 +47,7 @@ Strategy Options:
   --minimize=<boolean>                      - Minimize each of the process FSMs during GFSM to CFSM conversion [default false]
 ```
 
-As of revision:
-b4e374b9a560
+As of revision: 
+e1ca679d9ea7a5ee495dfdb1d0941fbf3772f853
 
 **Note: this page is auto-generated. Do not edit.**
