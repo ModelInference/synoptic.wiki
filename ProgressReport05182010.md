@@ -21,7 +21,7 @@ Because the Peterson algorithm is quiet complex we decided to experiment with a 
 
 Running synoptic on the output trace of this protocol, we get the following representation:
 
-![http://wiki.synoptic.googlecode.com/hg/images/stenning/output-pg.dot.png](http://wiki.synoptic.googlecode.com/hg/images/stenning/output-pg.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/stenning/output-pg.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/stenning/output-pg.dot.png)
 
 While the generic structure of the protocol is captured, we fail to present the resend-on-loss mechanics, i.e. the fragment carried by send and the fragment acknowledged by ack are not exposed in the graph.
 
@@ -49,7 +49,7 @@ Looking at the Peterson representations, we realized that the splitting heuristi
 
 As example, consider the second and third send node on the top of the graph counted from the left. There is no invariant that could force those to to be separate partitions, yet the trace is split at that point. During the development of the algorithm, it became apparent that sometimes no single split can satisfy an invariant, but rather a sequence of splits. In such cases, it is difficult to pick the right split to begin with. The conjecture is that we do not pick the right splits and end up splitting much more than is necessary. More such examples can be found allover the graph, e.g. the send nodes (and their successors) in the middle part of the graph.
 
-![http://wiki.synoptic.googlecode.com/hg/images/oversplitting.png](http://wiki.synoptic.googlecode.com/hg/images/oversplitting.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/oversplitting.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/oversplitting.png)
 
 ## Partitioning the Peterson trace by round ##
 
@@ -58,13 +58,13 @@ As example, consider the second and third send node on the top of the graph coun
 
 We partitioned the Peterson trace by local node's round id and studied the "invariant fingerprint" independent rounds to see if they could be groups\classified. We found several characteristic invariants schemata:
 
-![http://wiki.synoptic.googlecode.com/hg/images/inv-fingerprinting/invariants-node0-round1.dot.png](http://wiki.synoptic.googlecode.com/hg/images/inv-fingerprinting/invariants-node0-round1.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/inv-fingerprinting/invariants-node0-round1.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/inv-fingerprinting/invariants-node0-round1.dot.png)
 
 We noticed that the schemata are not always exactly the same; small variations exist:
 
-![http://wiki.synoptic.googlecode.com/hg/images/inv-fingerprinting/invariants-node0-round2.dot.png](http://wiki.synoptic.googlecode.com/hg/images/inv-fingerprinting/invariants-node0-round2.dot.png)
-![http://wiki.synoptic.googlecode.com/hg/images/inv-fingerprinting/invariants-node0-round3.dot.png](http://wiki.synoptic.googlecode.com/hg/images/inv-fingerprinting/invariants-node0-round3.dot.png)
-![http://wiki.synoptic.googlecode.com/hg/images/inv-fingerprinting/invariants-node4-round2.dot.png](http://wiki.synoptic.googlecode.com/hg/images/inv-fingerprinting/invariants-node4-round2.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/inv-fingerprinting/invariants-node0-round2.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/inv-fingerprinting/invariants-node0-round2.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/inv-fingerprinting/invariants-node0-round3.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/inv-fingerprinting/invariants-node0-round3.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/inv-fingerprinting/invariants-node4-round2.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/inv-fingerprinting/invariants-node4-round2.dot.png)
 
 We have not implemented an automatic classification yet.
 

@@ -1,7 +1,7 @@
 # Status #
 The original performance form the first paper was:
 
-![http://wiki.synoptic.googlecode.com/hg/images/improvements/original.png](http://wiki.synoptic.googlecode.com/hg/images/improvements/original.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/improvements/original.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/improvements/original.png)
 
 ## Model checking benchmarks ##
 This section contains results for an incremental benchmark suite (see
@@ -19,12 +19,12 @@ As background, currently the implementation is as follows:
 
 The results are as follows:
 
-![http://wiki.synoptic.googlecode.com/hg/images/rt.png](http://wiki.synoptic.googlecode.com/hg/images/rt.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/rt.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/rt.png)
 
 
   * The mining overhead is now insignificant.
   * The refinement phase is dominated by the model checking. The model checking phase itself is dominated by the cost to translate from our rep to the model checkers domain (transMC), and the final product automaton construction (prod). Note that the prod section at least could be improved by removing the did/can capabilities.
-![http://wiki.synoptic.googlecode.com/hg/images/mc.png](http://wiki.synoptic.googlecode.com/hg/images/mc.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/mc.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/mc.png)
 
 We are currently using [LTL2Büchi](http://ti.arc.nasa.gov/profile/dimitra/projects-tools/#LTL2Buchi) to obtain a büchi-automanton from an LTL formula. The model checking implementation is taken from [here](https://hammacher.name/ccs/).
 
@@ -36,7 +36,7 @@ We are currently using [LTL2Büchi](http://ti.arc.nasa.gov/profile/dimitra/proje
 
   * The split-all-at-once idea is also in the code. Benchmark results are as follows:
 > Overall improvements yield the following performance on the data-set from the paper: (note the scale changed on each axis).
-![http://wiki.synoptic.googlecode.com/hg/images/improvements/after.png](http://wiki.synoptic.googlecode.com/hg/images/improvements/after.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/improvements/after.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/improvements/after.png)
 
 ## TODO ##
   * Triple splits are not yet available

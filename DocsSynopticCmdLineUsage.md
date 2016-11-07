@@ -66,7 +66,7 @@ java -jar synoptic.jar -o some-dir/file-prefix -d /usr/local/bin/dot
 
 | **Initial graph** | **Final graph** |
 |:------------------|:----------------|
-| <img src='http://wiki.synoptic.googlecode.com/hg/images/DocsUsage/1.initial.png' height='50%' /> | <img src='http://wiki.synoptic.googlecode.com/hg/images/DocsUsage/1.png' height='50%' /> |
+| <img src='https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/DocsUsage/1.initial.png' height='50%' /> | <img src='https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/DocsUsage/1.png' height='50%' /> |
 
 **Notes:**
   * The default `-r` option is used when no `-r` option is passed -- it considers the entire log line as an event type.

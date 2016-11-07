@@ -78,11 +78,11 @@ In the following graph each connected component represents a possible
 interleaving of the several independent processes running at each
 node:
 
-![http://wiki.synoptic.googlecode.com/hg/images/peterson-max-concurrency/initial.dot.png](http://wiki.synoptic.googlecode.com/hg/images/peterson-max-concurrency/initial.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/peterson-max-concurrency/initial.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/peterson-max-concurrency/initial.dot.png)
 
 Bisim compresses the above graph as follows:
 
-![http://wiki.synoptic.googlecode.com/hg/images/peterson-max-concurrency/output-pg.dot.png](http://wiki.synoptic.googlecode.com/hg/images/peterson-max-concurrency/output-pg.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/peterson-max-concurrency/output-pg.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/peterson-max-concurrency/output-pg.dot.png)
 
 Notice that bisim fails to recover the underlying processes from the
 observed interleavings.
@@ -93,13 +93,13 @@ relationships we mined between the different messages. These include
 AP (always precedes), AFby (always followed by), and NFby (never followed
 by):
 
-![http://wiki.synoptic.googlecode.com/hg/images/peterson-max-concurrency/invariants.dot.png](http://wiki.synoptic.googlecode.com/hg/images/peterson-max-concurrency/invariants.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/peterson-max-concurrency/invariants.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/peterson-max-concurrency/invariants.dot.png)
 
 Here is an AP (always precedes) invariant sub-graph of the above. The
 invariant AP shows that `recv1 AlwaysPrecedes send2` is the important
 ordering.
 
-![http://wiki.synoptic.googlecode.com/hg/images/peterson-max-concurrency/invariants-AP.dot.png](http://wiki.synoptic.googlecode.com/hg/images/peterson-max-concurrency/invariants-AP.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/peterson-max-concurrency/invariants-AP.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/peterson-max-concurrency/invariants-AP.dot.png)
 
 For us, the ground truth at the nodes seems to be the following
 decomposition into concurrent processes.
@@ -129,7 +129,7 @@ places. The initial marking for our execution traces is one in which
 P0 contains three tokens. Note that the "init" and "end" transitions
 had to be artificially added -- they do not exist in the traces.
 
-![http://wiki.synoptic.googlecode.com/hg/images/peterson-max-concurrency/example-petri-net.png](http://wiki.synoptic.googlecode.com/hg/images/peterson-max-concurrency/example-petri-net.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/peterson-max-concurrency/example-petri-net.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/peterson-max-concurrency/example-petri-net.png)
 
 We have begun to explore how we can adapt our algorithms to work on
 petri nets. We believe that petri nets have a few advantages and
@@ -146,11 +146,11 @@ disadvantages over our current preferred representation:
 ### Preliminary Results ###
 In the following, the incremental steps of building the net. The last net is dysfunctional, the image is included for discussion purpose.
 
-![http://wiki.synoptic.googlecode.com/hg/images/petri-preliminary/final-noMutex.dot.png](http://wiki.synoptic.googlecode.com/hg/images/petri-preliminary/final-noMutex.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/petri-preliminary/final-noMutex.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/petri-preliminary/final-noMutex.dot.png)
 
-![http://wiki.synoptic.googlecode.com/hg/images/petri-preliminary/final-noAF.dot.png](http://wiki.synoptic.googlecode.com/hg/images/petri-preliminary/final-noAF.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/petri-preliminary/final-noAF.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/petri-preliminary/final-noAF.dot.png)
 
-![http://wiki.synoptic.googlecode.com/hg/images/petri-preliminary/final.dot.png](http://wiki.synoptic.googlecode.com/hg/images/petri-preliminary/final.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/petri-preliminary/final.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/petri-preliminary/final.dot.png)
 
 # Next Week : ProgressReport04272010 #
 

@@ -12,4 +12,4 @@ You can show this GUI from the command line by passing Synoptic the `--showGui` 
 
 The GUI support different graph layouts, allows step-by-step refinement and coarsening of the graph (to inspect the Synoptic algorithm), and has support for listing the log lines corresponding to a node in the model. Here is what it looks like:
 
-![http://wiki.synoptic.googlecode.com/hg/images/swing-gui-info.jpg](http://wiki.synoptic.googlecode.com/hg/images/swing-gui-info.jpg)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/swing-gui-info.jpg](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/swing-gui-info.jpg)

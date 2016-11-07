@@ -5,9 +5,9 @@ Suppose there are some traces coming from a very slow machine and some coming fr
 # Example #
 Consider the following outputs using two simple traces. The right graph was produced using Perfume with trace normalization, and the left one was produced with normalization disabled.
 
-![http://wiki.synoptic.googlecode.com/hg/images/perfume-without-normalization.png](http://wiki.synoptic.googlecode.com/hg/images/perfume-without-normalization.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/perfume-without-normalization.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/perfume-without-normalization.png)
 
-![http://wiki.synoptic.googlecode.com/hg/images/perfume-with-normalization.png](http://wiki.synoptic.googlecode.com/hg/images/perfume-with-normalization.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/perfume-with-normalization.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/perfume-with-normalization.png)
 
 While it seems on the left side that the transition from b to c always takes 4 time units, the right graph hints that the transition does not normally take the same amount of time. The fact that the transition from a to b takes 1 time units in the first trace and 4 in the second one could mean that the traces come from systems which differ in performance, so care has to be taken when assuming that an invariant has been found there.
 

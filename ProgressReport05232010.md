@@ -20,11 +20,11 @@
 
 Integrating the flow invariants worked out well. We found the desired Daikon invariant that accompanies the transition `ack -> send`: `send.fragment - ack.fragment = 1`. An obvious issue with the resulting representation below is that the invariant list must be made more concise to be readable:
 
-![http://wiki.synoptic.googlecode.com/hg/images/flow_invariants/flow-1.dot.png](http://wiki.synoptic.googlecode.com/hg/images/flow_invariants/flow-1.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/flow_invariants/flow-1.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/flow_invariants/flow-1.dot.png)
 
 If we make role and fragment to be non-comparable, the following representation emerges. This representation raises the question of whether there are generic non-comparability assumptions that work well. For example it might be in general a good idea to not consider the sender's address (e.g. role here) to be comparable with other message fields.
 
-![http://wiki.synoptic.googlecode.com/hg/images/flow_invariants/flow-1-comparability-restrictions.png](http://wiki.synoptic.googlecode.com/hg/images/flow_invariants/flow-1-comparability-restrictions.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/flow_invariants/flow-1-comparability-restrictions.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/flow_invariants/flow-1-comparability-restrictions.png)
 
 
 ## Merging after Splitting ##
@@ -36,7 +36,7 @@ We realized that the final representations derived with splitting could be made 
 
 As a result, we implemented a merge phase (i.e. GK-tail with K=**1?**) following the split phase. In particular, we perform a merge _only_ if the resulting representation retains all the temporal invariants.  For the Peterson representation from last week, we get the following:
 
-![http://wiki.synoptic.googlecode.com/hg/images/split-merge/output-pg-merged_1.dot.png](http://wiki.synoptic.googlecode.com/hg/images/split-merge/output-pg-merged_1.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/split-merge/output-pg-merged_1.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/split-merge/output-pg-merged_1.dot.png)
 
 The above representation is promising because we do not think it can be made more compact. A particular feature of this graph are a few strongly connected components that just beg for further simplification (we come back to this later in the report).
 
@@ -53,7 +53,7 @@ In summary, the reason for this is that the decision to perform a split is made 
 
 Specifically, consider the following diagram, and the corresponding reasoning:
 
-![http://wiki.synoptic.googlecode.com/hg/images/abcd.jpg](http://wiki.synoptic.googlecode.com/hg/images/abcd.jpg)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/abcd.jpg](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/abcd.jpg)
 
 The initial partition ABCD (containing messages from the trace -- A,B,C,D of same type) cannot be split by any combination of splits into partitions AC and BD, because we may not have a distinguishing transition that all messages in AC take, but all nodes in BD do not take, or vice versa. However, it may be the case that we may split ABCD into AD and BC because, for example, there is a transition X that AD takes and BC does not take. Similarly, there may exist transitions Y and Z that separate AD into A and D, and BC into B and C respectively. However, in sum the transitions X, Y, and Z do not imply the existence of a transition that separates AC and BD. Now that we have A, B, C, and D separated out, the merge algorithm may merge A with C, and B with D without violating any invariants (note: this may require a GK-Tail parameter k > 1).
 
@@ -61,7 +61,7 @@ The reasoning above is informal. We hope to write-up a concrete counter-example.
 
 If the above is to be believed, it has significant implications for the space of representations we are considering. In particular, this implies that merges and splits are not necessarily inverses of one another. So instead of a single dimension of representations, where split and merge act as refining\coarsening operations, we have a more complex space. Because splits cannot reproduce the affect of certain merges, perhaps they are better thought of as orthogonal operations. This yields the following picture concerning the reachability of representations with merge\split operations:
 
-![http://wiki.synoptic.googlecode.com/hg/images/split-merge.jpg](http://wiki.synoptic.googlecode.com/hg/images/split-merge.jpg)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/split-merge.jpg](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/split-merge.jpg)
 
 The black line indicates a series of splits made until the invariants are satisfied. It might be the case that the final representation can be compacted by merging without invalidating any invariants. The final result of merging may not be reachable by splitting, and it may be more compact than the representation derived with splitting alone.
 
@@ -81,11 +81,11 @@ To improve the representation we decided to replace an SCC in the representation
 
 From the SCC in the above graph among messages [active, send, recv] we mine the following dependencies. We mined that `active` depends on the `send`s and `recv`s preceding active, but that there are no dependencies between send and recv. (See below for a more detailed discussion.)
 
-![http://wiki.synoptic.googlecode.com/hg/images/split-merge/partition-3-invariants.dot.png](http://wiki.synoptic.googlecode.com/hg/images/split-merge/partition-3-invariants.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/split-merge/partition-3-invariants.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/split-merge/partition-3-invariants.dot.png)
 
 For the SCC among [send, recv] that follows `relay` we get the following dependencies. Note that these are exactly what we want! Also note that the output could be enhanced by using Daikon to infer that the payload is forwarded (i.e. unchanged between recv and send).
 
-![http://wiki.synoptic.googlecode.com/hg/images/split-merge/partition-1-invariants.dot.png](http://wiki.synoptic.googlecode.com/hg/images/split-merge/partition-1-invariants.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/split-merge/partition-1-invariants.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/split-merge/partition-1-invariants.dot.png)
 
 ### More details on the [send, recv, active] SCC ###
 

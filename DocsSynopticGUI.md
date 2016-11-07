@@ -10,9 +10,9 @@ Below are two screenshots that give an idea of how the two GUIs look.
 
 ## GWT-based GUI: ##
 
-![http://wiki.synoptic.googlecode.com/hg/images/gwt-gui.jpg](http://wiki.synoptic.googlecode.com/hg/images/gwt-gui.jpg)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/gwt-gui.jpg](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/gwt-gui.jpg)
 
 
 ## Swing-based GUI: ##
 
-![http://wiki.synoptic.googlecode.com/hg/images/swing-gui.jpg](http://wiki.synoptic.googlecode.com/hg/images/swing-gui.jpg)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/swing-gui.jpg](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/swing-gui.jpg)

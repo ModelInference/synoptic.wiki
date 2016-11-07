@@ -39,7 +39,7 @@ The web-app interface is organized into tabs. Below we overview each of the tabs
 ---
 
 
-![http://wiki.synoptic.googlecode.com/hg/images/synoptic-web-app/inputs_tab.jpg](http://wiki.synoptic.googlecode.com/hg/images/synoptic-web-app/inputs_tab.jpg)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/synoptic-web-app/inputs_tab.jpg](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/synoptic-web-app/inputs_tab.jpg)
 
 **Load Example Logs:** Click one of the links below to load an example log into the input fields.
   * TicketReservation: This log is taken from a hypothetical distributed trace of an online ticket-purchase system.
@@ -64,7 +64,7 @@ additional regular expressions. If more than two regular expression fields exist
 
 _(Only accessible after processing a log input.)_
 
-![http://wiki.synoptic.googlecode.com/hg/images/synoptic-web-app/invariants_tab.jpg](http://wiki.synoptic.googlecode.com/hg/images/synoptic-web-app/invariants_tab.jpg)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/synoptic-web-app/invariants_tab.jpg](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/synoptic-web-app/invariants_tab.jpg)
 
 **Invariant Table:**  Hover over an invariant to see it highlighted in the invariant graphic. Click on an invariant to activate/de-activate it. If the log is totally ordered, click on the invariant header to activate/de-activate all these invariants. Activating an invariant will make the invariant visible in the invariant graphic. Deactivating an invariant will gray out the invariant in the invariant table and make the invariant invisible in the invariant graphic. One might use this activating/deactivating feature to...
 
@@ -90,7 +90,7 @@ _(Only accessible after processing a log input.)_
 
 _(Only accessible after processing a log input.)_
 
-![http://wiki.synoptic.googlecode.com/hg/images/synoptic-web-app/model_tab.jpg](http://wiki.synoptic.googlecode.com/hg/images/synoptic-web-app/model_tab.jpg)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/synoptic-web-app/model_tab.jpg](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/synoptic-web-app/model_tab.jpg)
 
 **Export DOT:** Click to export a DOT file of the model.
 
@@ -103,4 +103,4 @@ _(Only accessible after processing a log input.)_
 
 You can also query the model about which paths map to concrete traces in the input log. To do so, SHIFT-CLICK the nodes along a path and click on **View Paths**. The panel on the left will show the unique traces from the input log that match up with, or map to, the abstract model nodes path you selected. You can click a radio-button for one of these to see the path highlighted in blue in the model. Here is what this looks like:
 
-![http://wiki.synoptic.googlecode.com/hg/images/synoptic-web-app/model_paths.jpg](http://wiki.synoptic.googlecode.com/hg/images/synoptic-web-app/model_paths.jpg)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/synoptic-web-app/model_paths.jpg](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/synoptic-web-app/model_paths.jpg)

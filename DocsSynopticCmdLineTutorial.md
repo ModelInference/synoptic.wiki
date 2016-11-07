@@ -308,7 +308,7 @@ Synoptic determined the following invariants after parsing the entire log file a
 
 After refinement, Synoptic will output the following model for {{{traces/TwoPhaceCommit/2pc\_3nodes\_100tx.log}}
 
-<img src='http://wiki.synoptic.googlecode.com/hg/images/synoptic_twopc.png' width='250em' />
+<img src='https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/synoptic_twopc.png' width='250em' />
 
 Each node in the model represents an event type, with the edges and their labels representing event transitions and their probability of occurring.
 The above model shows that the initial state is always tx\_prepare, transitioning with 67% chance to another tx\_prepare, 16% to an abort, and 17% chance to a commit event. Then through a series of aborts, commit, tx\_commit, or tx\_abort, each with their probability of occurring as labeled, the system will reach one of tx\_abort or tx\_commit before termination.
@@ -355,6 +355,6 @@ The following invariants are mined by Synoptic given the above regex and log:
 
 After refinement, Synoptic will output the following model for `/traces/abstract/osx-login-example/trace-full.txt`
 
-<img src='http://wiki.synoptic.googlecode.com/hg/images/synoptic_osx_login.png' width='250em' />
+<img src='https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/synoptic_osx_login.png' width='250em' />
 
 From the above graph, you can analyze the sequence of events that follow each other for an OSX login. The output also highlights a bug in the system, as a failed\_authorization event can be followed by an authorized event. This information can be used to identify bugs in the system.

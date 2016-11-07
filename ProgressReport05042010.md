@@ -23,12 +23,12 @@ In this trace `status` only follows `pong` if the payload of `pong` is 1.
 
 The graph obtained from per-node traces is:
 
-![http://wiki.synoptic.googlecode.com/hg/images/ping-pong-invariants/ping-minimized.dot.png](http://wiki.synoptic.googlecode.com/hg/images/ping-pong-invariants/ping-minimized.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/ping-pong-invariants/ping-minimized.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/ping-pong-invariants/ping-minimized.dot.png)
 
 
 Without node separation, we get the following graph:
 
-![http://wiki.synoptic.googlecode.com/hg/images/ping-pong-invariants/ping-minimized-nosep.dot.png](http://wiki.synoptic.googlecode.com/hg/images/ping-pong-invariants/ping-minimized-nosep.dot.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/ping-pong-invariants/ping-minimized-nosep.dot.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/ping-pong-invariants/ping-minimized-nosep.dot.png)
 
 
 
@@ -60,7 +60,7 @@ Without node separation, we get the following graph:
 
 In the following picture the leftmost connected component describes relay nodes that _do not have internal concurrency_. They are single threaded, but connected to an event loop. This means, that even without **intra-node** concurrency, there is **inter-node** concurrency that must be taken care of. Both types of concurrency introduce non-determinism. If we had full concurrency support, this would be a linear trace with concurrency markers and not the bottom-up tree structure we are seeing right now.
 
-![http://wiki.synoptic.googlecode.com/hg/images/peterson-norand.png](http://wiki.synoptic.googlecode.com/hg/images/peterson-norand.png)
+![https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/peterson-norand.png](https://raw.githubusercontent.com/wiki/ModelInference/synoptic/images/peterson-norand.png)
 
 The picture exhibits another phenomenon which is related to the assumption stated above in point (1) -- the initial states are different for all traces, which is clearly wrong: Initially, the nodes behaviour is not fixed, instead it depends on the messages received, thus at least the `send` states should be merged.
 
