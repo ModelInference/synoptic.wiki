@@ -76,7 +76,7 @@ Finally, you will want to test your build:
 
 ---
 
-**Note: these instructions (particularly the ant 'deployment-war' command) break on current version of Synoptic. They are known to work with commit b08f7b9bad3c2f8bb746196bfb5eaa8366ad5719. See Issue [#410](../../issues/410) for more information.**
+**Note: these instructions (particularly the ant 'deployment-war' command) break on current version of Synoptic. They are known to work with commit b08f7b9bad3c2f8bb746196bfb5eaa8366ad5719. See Issue [#410](https://github.com/ModelInference/synoptic/issues/410) for more information.**
 
 
 The SynopticGWT project may be compiled into a
