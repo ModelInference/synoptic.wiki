@@ -6,7 +6,7 @@ To install Synoptic, [check out the source](http://code.google.com/p/synoptic/so
 
 You have two options for installing SynopticGWT:
   * Run SynopticGWT as a desktop application
-  * [Deploy SynopticGWT](DocsInstallation#Deploying_SynopticGWT) onto a stand-alone web-server
+  * [Deploy SynopticGWT](#deploying-synopticgwt-onto-a-server) onto a stand-alone web-server
 
 Once you have installed Synoptic, you can learn more about how to use it:
   * Command line
