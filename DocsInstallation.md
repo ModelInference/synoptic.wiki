@@ -33,16 +33,21 @@ Synoptic will try to find the GraphViz `dot` command in a few different location
 
 ---
 
+Requirements:
 
-Make sure that you have installed a copy of **[JRE 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html)** or higher and that the `java` command is in your path.
+* Make sure that you have installed a copy of **[JRE 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html)** or higher and that the `java` command is in your path.
+* Make sure that you have ant version 1.9 or higher (`ant -version`)
 
-First, you will need to [check out](http://code.google.com/p/synoptic/source/checkout) the Synoptic source code repository (**warning**: it is over 250MB).
+First, you will need to clone the Synoptic source code repository (**warning**: it is over 250MB):
+
+    git clone https://github.com/ModelInference/synoptic/
+    cd synoptic
 
 Next, you can build Synoptic from the command line with `ant`, or build it from within [Eclipse](http://www.eclipse.org/) (a Java IDE).
+To build from the command line (simpler), assuming that you checked out the code into `synoptic/`, there will be a top-level `synoptic/build.xml` file for `ant` to build all of the projects in the repository.
 
-Building from the command line (simpler):
-  1. Assuming that you checked out the code into `synoptic/`, there will be a top-level `synoptic/build.xml` file for `ant` to build all of the projects in the repository.
-  1. Run `ant synoptic` inside the `synoptic/` directory to build synoptic and all of its dependencies.
+    cd synoptic
+    ant synoptic # build synoptic and all of its dependencies.
 
 
 Building from within Eclipse (more complex):
