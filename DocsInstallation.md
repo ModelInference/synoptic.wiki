@@ -46,7 +46,6 @@ First, you will need to clone the Synoptic source code repository (**warning**: 
 Next, you can build Synoptic from the command line with `ant`, or build it from within [Eclipse](http://www.eclipse.org/) (a Java IDE).
 To build from the command line (simpler), assuming that you checked out the code into `synoptic/`, there will be a top-level `synoptic/build.xml` file for `ant` to build all of the projects in the repository.
 
-    cd synoptic
     ant synoptic # build synoptic and all of its dependencies.
 
 
